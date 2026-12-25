@@ -1,0 +1,11 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SMART MENU</title><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header><img id="logo" hidden alt=""><h1 id="name">SMART MENU</h1><img id="hero" hidden alt="" style="width:100%;max-height:320px;object-fit:cover;border-radius:16px">
+<p>أهلاً وسهلاً بكم</p><p id="info"></p><a class="btn" href="#list">تصفح المنيو</a><button id="order">اطلب الآن</button><span id="contact"></span></header>
+<main><input id="search" placeholder="ابحث عن أكلة"><div id="cats"></div><div id="list" class="grid"></div></main>
+<button id="cartBtn"></button>
+<dialog id="cart"><h2>سلة المشتريات</h2><div id="items"></div>
+<form id="form"><input name="name" placeholder="الاسم" required maxlength="60"><input name="phone" placeholder="رقم الهاتف" required pattern="[0-9+ ]{7,15}">
+<select name="type"><option>توصيل</option><option>استلام</option></select><input name="address" placeholder="عنوان التوصيل" maxlength="200"><textarea name="notes" placeholder="ملاحظات" maxlength="300"></textarea>
+<h3 id="total"></h3><button>تأكيد الطلب</button><button type="button" onclick="cart.close()">إغلاق</button></form></dialog>
+<script type="module" src="app.js"></script></body></html>

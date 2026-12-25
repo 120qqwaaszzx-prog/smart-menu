@@ -1,0 +1,10 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة التحكم</title><link rel="stylesheet" href="style.css"></head><body><main>
+<form id="login"><h1>دخول المدير</h1><input name="email" type="email" placeholder="البريد" required><input name="pass" type="password" placeholder="كلمة المرور" required><button>دخول</button></form>
+<div id="panel" hidden><button id="out">خروج</button>
+<h2>بيانات المطعم</h2><form id="settings" class="card">
+<input name="name" placeholder="اسم المطعم"><input name="phone" placeholder="الهاتف"><input name="whatsapp" placeholder="واتساب بالصيغة الدولية، أرقام فقط"><input name="address" placeholder="العنوان"><input name="hours" placeholder="ساعات العمل"><input name="fee" type="number" min="0" placeholder="رسوم التوصيل">
+<label>لون العناوين<input name="color" type="color" value="#ffc43d"></label><label>الشعار<input name="logo" type="file" accept="image/*"></label><label>الصورة الرئيسية<input name="hero" type="file" accept="image/*"></label><button>حفظ</button></form>
+<h2>الأقسام</h2><button id="seed">إضافة الأقسام الأساسية</button><button id="newCat">قسم جديد</button><div id="cats"></div>
+<h2>المنتج</h2><form id="product" class="card"><input name="name" placeholder="الاسم" required><textarea name="desc" placeholder="الوصف"></textarea><select name="category" required></select>
+<input name="price" type="number" min="0" placeholder="السعر" required><input name="sale" type="number" min="0" placeholder="سعر العرض (اختياري)"><input name="extras" placeholder="إضافات: جبن:1000, صوص:500"><input name="tags" placeholder="الأكثر مبيعاً, الجديد, المميزة"><input name="image" type="file" accept="image/*"><button>حفظ المنتج</button><button type="reset">جديد</button></form><div id="products" class="grid"></div>
+<h2>الطلبات</h2><p id="stats"></p><div id="orders" class="grid"></div></div></main><script type="module" src="admin.js"></script></body></html>

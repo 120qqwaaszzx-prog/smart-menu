@@ -1,0 +1,10 @@
+import {initializeApp} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+import {firebaseConfig} from "./firebase-config.js";
+export * from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+import {getFirestore} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+export const app = initializeApp(firebaseConfig);
+export const db = getFirestore(app);
+export const $ = s => document.querySelector(s);
+export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+export const money = n => Number(n||0).toLocaleString("en-US") + " د.ع";
+export const STATUS = ["طلب جديد","قيد المراجعة","قيد التحضير","جاهز","خرج للتوصيل","مكتمل","ملغي"];
